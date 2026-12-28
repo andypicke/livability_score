@@ -4,6 +4,8 @@ How easily can people who live in Denver's apartments walk to everyday places? T
 
 The median complex scores 72. The highest scores are around Union Station, and the lowest are far from both groceries and rail. The score covers walking access only: it says nothing about rent, safety, noise or building quality.
 
+**[Open the interactive map](https://andypicke.github.io/livability_score/)** (about 11 MB, so it may take a few seconds to load)
+
 For the full results, method and checks, see the two-page [report](livability_report.pdf).
 
 ## How the score works
@@ -39,6 +41,7 @@ OpenStreetMap changes over time, so a fresh run may not match the report exactly
 | File | Contents |
 | --- | --- |
 | `livability.ipynb` | The full analysis, including an interactive map. GitHub may not preview it because of its size, so open it in Jupyter. |
+| `docs/index.html` | The interactive map as a web page, saved by the notebook |
 | `livability_report.pdf` | Summary of the method, results and checks |
 | `data/denver_complexes.parquet` | One row per complex, with its scores |
 | `data/denver_apartments.parquet` | One row per building, with its scores |
