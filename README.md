@@ -52,6 +52,8 @@ OpenStreetMap changes over time, so a fresh run may not match the report exactly
 - **Routes are simplified.** They ignore hills, difficult crossings and how safe a walk feels.
 - **Transit service isn't measured.** A stop counts the same however often buses or trains run.
 
-## Data credit
+## Credits
+
+Built with the help of [Claude Code](https://claude.com/claude-code).
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
