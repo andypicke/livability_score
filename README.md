@@ -60,3 +60,7 @@ OpenStreetMap changes over time, so a fresh run may not match the report exactly
 Built with the help of [Claude Code](https://claude.com/claude-code).
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
+
+## License
+
+The code is available under the [MIT License](LICENSE). The files in `data/` and the map data in `docs/index.html` come from OpenStreetMap and stay under the Open Database License.
