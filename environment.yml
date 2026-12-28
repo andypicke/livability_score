@@ -1,0 +1,15 @@
+name: livability
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - osmnx=2.*
+  - scipy
+  - geopandas
+  - folium
+  - mapclassify
+  - matplotlib-base
+  - pyarrow
+  - jupyterlab
+  - ipykernel

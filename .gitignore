@@ -1,0 +1,15 @@
+# OpenStreetMap downloads and the walking network (rebuilt by the notebook)
+cache/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# SQLite/GeoPackage sidecar files
+*.gpkg-wal
+*.gpkg-shm
+
+# Editor / OS
+.DS_Store
+.vscode/
